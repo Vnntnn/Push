@@ -54,6 +54,20 @@ class GapBuffer {
         }
 
         void display() {
-
+            int characterCount = 0;
+            for (int i = 0; i < gapStart; i++) cout << buffer[i]; characterCount++;
+            for (int i = gapEnd + 1; i < bufferSize; i++) cout << buffer[i]; characterCount++;
+            cout << endl;
+            cout << characterCount << endl;
         }
+};
+
+int main() {
+    GapBuffer g(10);
+    g.insert('a');
+    g.insert('b');
+    g.insert('c');
+    g.insert('d');
+    g.insert('e');
+    g.display();
 }
