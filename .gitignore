@@ -1,2 +1,3 @@
-main
-xample/test
+**/main
+**/test
+**/editor
